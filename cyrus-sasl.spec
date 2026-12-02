@@ -33,7 +33,7 @@
 Summary:	The Simple Authentication and Security Layer
 Name:		cyrus-sasl
 Version:	2.1.28
-Release:	10
+Release:	11
 License:	BSD-style
 Group:		System/Libraries
 Url:		https://cyrusimap.org/
